@@ -6,7 +6,7 @@
 
 class Game
 {
- public:
+public:
 	Game(sf::RenderWindow& window);
 	~Game();
 	bool init();
@@ -18,9 +18,8 @@ class Game
 	void keyReleased(const sf::Event::KeyReleased* event);
 	void mouseMoved(const sf::Event::MouseMoved* event);
 
- private:
+private:
 	sf::RenderWindow& window;
 
 	std::shared_ptr<Board> board;
 };
-
