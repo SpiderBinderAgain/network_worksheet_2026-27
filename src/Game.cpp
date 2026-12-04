@@ -1,6 +1,5 @@
 
 #include "Game.h"
-#include "Tile.h"
 #include <iostream>
 
 Game::Game(sf::RenderWindow& game_window)

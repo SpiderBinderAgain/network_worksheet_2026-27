@@ -2,7 +2,7 @@
 #pragma once
 
 #include <SFML/Graphics.hpp>
-#include "Board.h"
+#include "Game/Board.h"
 
 class Game
 {

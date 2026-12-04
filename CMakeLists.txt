@@ -22,14 +22,14 @@ set(SOURCE_FILES
     src/Game.cpp 
     src/Game.h 
 
-    "src/Tile.h" 
-    "src/Tile.cpp" 
-    "src/Piece.h" 
-    "src/Piece.cpp" 
-    "src/Player.h" 
-    "src/Player.cpp" 
-    "src/Board.h" 
-    "src/Board.cpp" 
+    "src/Game/Tile.h" 
+    "src/Game/Tile.cpp" 
+    "src/Game/Piece.h" 
+    "src/Game/Piece.cpp" 
+    "src/Game/Player.h" 
+    "src/Game/Player.cpp" 
+    "src/Game/Board.h" 
+    "src/Game/Board.cpp" 
 
     "src/Network/Server.h" 
     "src/Network/Server.cpp" 
