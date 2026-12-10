@@ -84,7 +84,7 @@ void Game::mouseButtonPressed(const sf::Event::MouseButtonPressed* event)
 
             m_server = std::make_unique<Server>();
             m_server->init();
-            m_server->run();
+            m_thread_network = std::thread([&] { m_server->run(); });
         }
         else if (m_client_button.getGlobalBounds().contains(cursor_position))
         {
@@ -94,6 +94,7 @@ void Game::mouseButtonPressed(const sf::Event::MouseButtonPressed* event)
 
             m_client = std::make_unique<Client>();
             m_client->connect();
+            m_thread_network = std::thread([&] { m_client->run(); });
         }
         break;
 

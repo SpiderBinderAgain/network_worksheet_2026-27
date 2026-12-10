@@ -27,6 +27,7 @@ private:
 
 	std::unique_ptr<Server> m_server;
 	std::unique_ptr<Client> m_client;
+	std::thread m_thread_network;
 
 	sf::Font m_default_font;
 	std::unique_ptr<sf::Text> m_menu_text;
